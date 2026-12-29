@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#140819" />
+  <title>Boop Choir! — 3D Funky Chorus Rhythm Show</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <canvas id="stage" aria-label="Boop Choir 3D Musical Trio Stage"></canvas>
+
+  <header class="stage-top">
+    <div class="top-row">
+      <div class="brand">
+        <span class="eyebrow">✦ 116 BPM Funk Choir</span>
+        <h1 class="title">Boop <em>Choir!</em></h1>
+      </div>
+
+      <div class="top-right">
+        <div class="score-pill" aria-label="Score">
+          <span>★</span>
+          <span id="scoreVal">0</span>
+        </div>
+        <button id="btnSound" class="icon-btn" type="button" aria-label="Mute Music" title="Music">
+          <svg viewBox="0 0 24 24"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+        </button>
+        <button id="btnRestart" class="icon-btn" type="button" aria-label="Restart Song" title="Restart">
+          <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="progress-track">
+      <div id="progressFill" class="progress-fill"></div>
+    </div>
+  </header>
+
+  <div class="status-stack">
+    <div id="comboBadge" class="combo-badge" aria-live="polite"></div>
+    <div id="cueCallout" class="cue-callout" aria-live="polite"></div>
+  </div>
+
+  <div id="judgePop" class="judge-pop" aria-live="polite"></div>
+  <div id="startBanner" class="start-banner">✦ TAP ANY SINGER TO START THE GROOVE!</div>
+
+  <footer class="lane-bar">
+    <div id="lane0" class="lane-pill" data-idx="0">
+      <span class="lane-name">BASS</span>
+      <span class="cue-tag"></span>
+    </div>
+    <div id="lane1" class="lane-pill" data-idx="1">
+      <span class="lane-name">DIVA</span>
+      <span class="cue-tag"></span>
+    </div>
+    <div id="lane2" class="lane-pill" data-idx="2">
+      <span class="lane-name">SNAP</span>
+      <span class="cue-tag"></span>
+    </div>
+  </footer>
+
+  <!-- Encore Concert Poster Finale Card -->
+  <section id="endOverlay" class="end-overlay" aria-live="assertive">
+    <div class="poster-card">
+      <div class="poster-eyebrow">✦ Concert Finale</div>
+      <div id="endRank" class="poster-rank">S+</div>
+      <h2 id="endHeadline" class="poster-headline">Standing Ovation!</h2>
+
+      <div class="poster-grid">
+        <div class="p-stat">
+          <span id="statScore" class="p-val">0</span>
+          <span class="p-lbl">Score</span>
+        </div>
+        <div class="p-stat">
+          <span id="statPerfect" class="p-val">0</span>
+          <span class="p-lbl">Perfects</span>
+        </div>
+        <div class="p-stat">
+          <span id="statCombo" class="p-val">0×</span>
+          <span class="p-lbl">Max Combo</span>
+        </div>
+        <div class="p-stat">
+          <span id="statGroove" class="p-val">100%</span>
+          <span class="p-lbl">Groove</span>
+        </div>
+      </div>
+
+      <button id="btnEncore" class="encore-btn" type="button">Encore! Play Again</button>
+    </div>
+  </section>
+
+  <script type="module" src="./js/game.js"></script>
+</body>
+</html>
